@@ -1,0 +1,3 @@
+pygame==2.6.1
+PyYAML==6.0.5
+ffpyplayer==4.5.4
