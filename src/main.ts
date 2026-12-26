@@ -1,7 +1,6 @@
 import { Application, Assets, Sprite, type Texture } from 'pixi.js'
 import { Story } from './story'
 import scenes from './story.json'
-import { connect, showEndingAd } from './platform'
 import './style.css'
 
 const get = <T extends HTMLElement = HTMLElement>(q: string) => document.querySelector<T>(q)!
@@ -16,21 +15,18 @@ const effect = new Audio()
 const channels = [music, voice, effect, video]
 music.loop = true
 let story = new Story(scenes)
-let sdk: Awaited<ReturnType<typeof connect>>
 type Screen = 'menu' | 'game' | 'pause' | 'film'
 let screen: Screen = 'menu'
-let platformPaused = false
-let playing = false
 let loading = true
 let currentImage = ''
 let frame = 0
 let letters = 0
 let elapsed = 0
 let lastTime = 0
-type Film = 'car' | 'endingCredits' | 'menuCredits'
-let currentFilm: Film = 'menuCredits'
+type Film = 'car' | 'credits'
+let currentFilm: Film = 'credits'
 let interacted = false
-const suspended = () => platformPaused || document.hidden
+const suspended = () => document.hidden
 const active = () => !suspended() && screen !== 'pause' && !loading
 
 function updateVolume() {
@@ -38,7 +34,6 @@ function updateVolume() {
   for (const channel of channels) channel.volume = channel === music ? level * .15 : level
 }
 function play(channel: HTMLMediaElement) {
-  // The game iframe loads behind Yandex's Play now overlay.
   if (channel === music && screen === 'menu' && !interacted) return
   channel.play().catch(error => {
     if (error.name !== 'AbortError') console.warn('Playback unavailable', error)
@@ -56,11 +51,6 @@ function sound(channel: HTMLAudioElement, path?: string) {
 }
 function sync() {
   const game = active() && screen === 'game'
-  if (game !== playing) {
-    playing = game
-    if (playing) sdk?.features.GameplayAPI?.start()
-    else sdk?.features.GameplayAPI?.stop()
-  }
   for (const channel of channels) {
     if (!active()) channel.pause()
     else if (channel.getAttribute('src') && channel.paused && !channel.ended) play(channel)
@@ -140,7 +130,7 @@ function move(choice?: number, back = false) {
   } else {
     const result = story.advance(choice)
     if (result === 'blocked') return
-    if (result === 'ended') return film(story.scene.id === 'final_brother' ? 'car' : 'endingCredits')
+    if (result === 'ended') return film(story.scene.id === 'final_brother' ? 'car' : 'credits')
   }
   renderLine(previous !== story.position.scene).catch(fail)
 }
@@ -152,12 +142,11 @@ function film(kind: Film) {
 }
 async function skip() {
   if (screen !== 'film' || !active()) return
-  if (currentFilm === 'car') return film('endingCredits')
-  // Lock both the skip button and the ended event before the SDK can pause us.
+  if (currentFilm === 'car') return film('credits')
+  // Ignore duplicate skip and ended events while the menu loads.
   loading = true
   sync()
   get('#skip').hidden = true
-  if (currentFilm === 'endingCredits') await showEndingAd(sdk)
   await menu().catch(fail)
   get('#skip').hidden = false
 }
@@ -178,7 +167,7 @@ get('#play').onclick = () => {
   sound(music, 'audio_ogg/game_soundtrack.ogg')
   renderLine(true).catch(fail)
 }
-get('#credits').onclick = () => film('menuCredits')
+get('#credits').onclick = () => film('credits')
 get('#skip').onclick = video.onended = skip
 video.onclick = () => { if (video.paused && active()) play(video) }
 get('#home').onclick = () => menu().catch(fail)
@@ -215,16 +204,13 @@ document.onkeydown = e => {
 
 async function start() {
   updateVolume()
-  const platform = connect(value => { platformPaused = value; sync() })
   await app.init({width:1920,height:1080,autoStart:false, preference:'webgl'})
   get('main').prepend(app.canvas)
   app.stage.addChild(background)
-  const [platformSdk] = await Promise.all([
-    platform, document.fonts.load('36px Caslon'), document.fonts.load('48px Ride'),
+  await Promise.all([
+    document.fonts.load('36px Caslon'), document.fonts.load('48px Ride'),
     ...Array.from(document.images, img => img.decode())
   ])
-  sdk = platformSdk
   await menu()
-  sdk?.features.LoadingAPI.ready()
 }
 start().catch(fail)
