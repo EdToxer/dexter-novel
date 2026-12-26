@@ -1,9 +1,6 @@
-__pycache__/
-*.py[cod]
-.venv/
-.env
-build/
+node_modules/
 dist/
-*.7z
-*.wav
-*.log
+*.zip
+.test/
+package/
+npm.tgz

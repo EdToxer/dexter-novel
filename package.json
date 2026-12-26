@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@types/node": "^24.19.5",
+    "pixi.js": "^8.24.0",
+    "playwright": "^1.66.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "yaml": "^2.9.1"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/prepare.mjs && vite",
+    "build": "node scripts/prepare.mjs && tsc && vite build --base=./",
+    "test": "node scripts/prepare.mjs && node --test scripts/story.test.mjs",
+    "preview": "vite preview"
+  }
+}

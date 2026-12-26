@@ -1,6 +1,6 @@
 - id: night
   background: bg_assets/1_scene_night_store.jpg
-  sfx: audio_ogg/car.ogg
+  sfx: sfx_assets/car.wav
   dialogues:
   - speaker: Внутренний голос
     text: Сегодня та самая ночь. Это повторится снова и снова. Сегодня у меня особая
@@ -10,7 +10,7 @@
   dialogues:
   - speaker: Внутренний голос
     text: Ни души. Идеально.
-    sfx: audio_ogg/door_opening.ogg
+    sfx: sfx_assets/door_opening.wav
 - id: night
   background: bg_assets/1_scene_night_store_donuts.jpg
   dialogues:
@@ -18,46 +18,46 @@
     text: Красота. Он ждет меня. Идеальный. Сочный. Мой.
   - speaker: Внутренний голос
     text: Черт! Что это за звук?
-    sfx: audio_ogg/noise.ogg
+    sfx: sfx_assets/noise.wav
 - id: night
   background: bg_assets/1_scene_night_store_brian_alone.jpg
   dialogues:
   - speaker: ???
     text: Ну надо же, вор.
-    voice: audio_ogg/m_brian_1.ogg
+    voice: voices_assets/m_brian_1.wav
   - speaker: ???
     text: '...'
   - speaker: ???
     text: Выходи. Я давно ждал тебя.
-    voice: audio_ogg/m_brian_2.ogg
+    voice: voices_assets/m_brian_2.wav
 - id: night
   background: bg_assets/1_scene_night_store_brian_dexter.jpg
   dialogues:
   - speaker: Декстер Морган
     text: Кто ты и почему ждал меня!?
-    voice: audio_ogg/m_dexter_1.ogg
+    voice: voices_assets/m_dexter_1.wav
   - speaker: ???
     text: Декстер, успокойся... Нам нужно поговорить.
-    voice: audio_ogg/m_brian_12.ogg
+    voice: voices_assets/m_brian_12.wav
   - speaker: Внутренний Голос
     text: Откуда он знает мое имя? Хотя лицо знакомое... Мы с ним не встречались?
   - speaker: Декстер Морган
     text: Мне кажется... я тебя знаю.
-    voice: audio_ogg/m_dexter_2.ogg
+    voice: voices_assets/m_dexter_2.wav
   - speaker: ???
     text: Может быть. Но я никогда не забывал о тебе.
-    voice: audio_ogg/m_brian_3.ogg
+    voice: voices_assets/m_brian_3.wav
   - speaker: Внутренний Голос
     text: Это плохо. Очень плохо. Люди, которые знают меня, обычно не появляются посреди
       ночи в магазине пончиков.
   - speaker: ???
     text: Ты всегда берешь один и тот же. Шоколадная глазурь, не так ли?
-    voice: audio_ogg/m_brian_4.ogg
+    voice: voices_assets/m_brian_4.wav
   - speaker: ???
     text: '...'
   - speaker: ???
     text: Привычки - интересная вещь...
-    voice: audio_ogg/m_brian_5.ogg
+    voice: voices_assets/m_brian_5.wav
   - choices:
     - text: Ты следил за мной?
       branch: a
@@ -67,44 +67,44 @@
       branch: c
   - speaker: Декстер Морган
     text: Ты следил за мной?
-    voice: audio_ogg/m_dexter_3.ogg
+    voice: voices_assets/m_dexter_3.wav
     branch: a
   - speaker: ???
     text: Скажем так... я наблюдал за тобой.
-    voice: audio_ogg/m_brian_6.ogg
+    voice: voices_assets/m_brian_6.wav
     branch: a
   - speaker: Внутренний Голос
     text: Наблюдатель. Обычно это моя роль. Мне не нравится, когда ее отбирают.
     branch: a
   - speaker: Декстер Морган
     text: Что ты тут делаешь? Ты кассир?
-    voice: audio_ogg/m_dexter_4.ogg
+    voice: voices_assets/m_dexter_4.wav
     branch: b
   - speaker: ???
     text: Обычно нет, но сегодня - да.
-    voice: audio_ogg/m_brian_7.ogg
+    voice: voices_assets/m_brian_7.wav
     branch: b
   - speaker: Декстер Морган
     text: Мне... Мне пора.
-    voice: audio_ogg/m_dexter_5.ogg
+    voice: voices_assets/m_dexter_5.wav
     branch: c
   - speaker: ???
     text: Уже уходишь?
-    voice: audio_ogg/m_brian_8.ogg
+    voice: voices_assets/m_brian_8.wav
     branch: c
   - speaker: ???
     text: '...'
     branch: c
   - speaker: ???
     text: А ведь мы только познакомились...
-    voice: audio_ogg/m_brian_9.ogg
+    voice: voices_assets/m_brian_9.wav
     branch: c
   - speaker: Внутренний Голос
     text: Нехорошо. Очень нехорошо.
-    sfx: audio_ogg/police_siren.ogg
+    sfx: sfx_assets/police_siren.wav
   - speaker: ???
     text: Кажется, кто-то вызвал полицию.
-    voice: audio_ogg/m_brian_10.ogg
+    voice: voices_assets/m_brian_10.wav
   - speaker: Внутренний Голос
     text: Гарри бы не хотел, чтобы меня так глупо поймали. Пора бежать.
 - id: night
@@ -112,69 +112,69 @@
   dialogues:
   - speaker: Внутренний Голос
     text: Иногда даже идеальный план рушится из-за непредвиденной ошибки.
-    sfx: audio_ogg/running.ogg
+    sfx: sfx_assets/running.wav
 - id: night
   background: bg_assets/1_scene_night_store_donut_brian.jpg
   dialogues:
   - speaker: ???
     text: Какой же ты все-таки предсказуемый, братец.
-    voice: audio_ogg/m_brian_11.ogg
+    voice: voices_assets/m_brian_11.wav
 - id: investigation
   background: bg_assets/2_scene_doakes_masuka.jpg
-  sfx: audio_ogg/office.ogg
+  sfx: sfx_assets/office.wav
   dialogues:
   - speaker: Сержант Доакс
     text: Кто ворует всего один пончик? Вор даже денег из кассы не взял...
-    voice: audio_ogg/d_james_1.ogg
+    voice: voices_assets/d_james_1.wav
   - speaker: Винс Масука
     text: Я думаю, что у вора очень личная связь с этим пончиком...
-    voice: audio_ogg/v_masuka_1.ogg
+    voice: voices_assets/v_masuka_1.wav
 - id: investigation
   background: bg_assets/2_scene_doakes_masuka_landy_far.jpg
   dialogues:
   - speaker: Винс Масука
     text: Это же... Фрэнк Ланди?
-    voice: audio_ogg/v_masuka_2.ogg
+    voice: voices_assets/v_masuka_2.wav
   - speaker: Сержант Доакс
     text: Тот самый Фрэнк Ланди... Легенда всего ФБР, который раскрыл не раскрываемые
       дела!
-    voice: audio_ogg/d_james_2.ogg
+    voice: voices_assets/d_james_2.wav
 - id: investigation
   background: bg_assets/2_scene_doakes_masuka_landy.jpg
   dialogues:
   - speaker: Фрэнк Ланди
     text: Где у вас тут судмедэксперт? Мне нужно поговорить с главным из них.
-    voice: audio_ogg/f_landi_1.ogg
+    voice: voices_assets/f_landi_1.wav
   - speaker: Винс Масука
     text: Здравствуйте, сэр... Пройдите к Декстеру Моргану, он главный.
-    voice: audio_ogg/v_masuka_3.ogg
+    voice: voices_assets/v_masuka_3.wav
 - id: investigation
   background: bg_assets/2_scene_lab_dexter_landy.jpg
   dialogues:
   - speaker: Фрэнк Ланди
     text: Вы Декстер Морган?
-    voice: audio_ogg/f_landi_2.ogg
+    voice: voices_assets/f_landi_2.wav
   - speaker: Декстер Морган
     text: Да, сэр. Чем вам помочь?
-    voice: audio_ogg/m_dexter_6.ogg
+    voice: voices_assets/m_dexter_6.wav
   - speaker: Фрэнк Ланди
     text: Декстер, мне нужна твоя помощь. Чтобы поймать вора, нужны только факты -
       ДНК, отпечатки и другие улики.
-    voice: audio_ogg/f_landi_3.ogg
+    voice: voices_assets/f_landi_3.wav
   - speaker: Внутренний Голос
     text: Но кодекс Гарри предусмотрел все - мои места преступления всегда чисты.
   - speaker: Фрэнк Ланди
     text: Мистер Морган, я жду вас на совещании, где мы все обсудим план действий.
-    voice: audio_ogg/f_landi_4.ogg
+    voice: voices_assets/f_landi_4.wav
 - id: investigation
   background: bg_assets/2_scene_all_together.jpg
   dialogues:
   - speaker: Анхель Батиста
     text: Может, дело не в пончиках? Он точно ничего не взял помимо них?
-    voice: audio_ogg/b_angel_1.ogg
+    voice: voices_assets/b_angel_1.wav
   - speaker: Сержант Доакс
     text: Морган, ты проверил все место преступления? Был украден только один пончик?
-    voice: audio_ogg/d_james_3.ogg
+    voice: voices_assets/d_james_3.wav
   - choices:
     - text: Сержант, я еще не был на месте преступления...
       branch: a
@@ -185,44 +185,44 @@
   - speaker: Сержант Доакс
     text: Тогда какой толк от тебя? Шуруй к Масуке, помоги ему с уликами, которые
       он уже нашел...
-    voice: audio_ogg/d_james_4.ogg
+    voice: voices_assets/d_james_4.wav
     branch: a
   - speaker: Анхель Батиста
     text: Сержант Доакс, вам стоит быть более профессиональным...
-    voice: audio_ogg/b_angel_2.ogg
+    voice: voices_assets/b_angel_2.wav
     branch: a
   - speaker: Сержант Доакс
     text: А ты, Батиста, не защищай его! Пусть он делает свою чертову работу, как
       Масука.
-    voice: audio_ogg/d_james_5.ogg
+    voice: voices_assets/d_james_5.wav
     branch: a
   - speaker: Декстер Морган
     text: Так точно, сержант!
-    voice: audio_ogg/m_dexter_7.ogg
+    voice: voices_assets/m_dexter_7.wav
     branch: a
   - speaker: Декстер Морган
     text: '...'
     branch: b
   - speaker: Сержант Доакс
     text: Снова воды в рот набрал, Морган? Иди к Масуке, ему нужна твоя помощь...
-    voice: audio_ogg/d_james_6.ogg
+    voice: voices_assets/d_james_6.wav
     branch: b
   - speaker: Сержант Доакс
     text: Тогда тебе с Масукой стоит еще раз съездить на место преступления, просмотрите
       все еще раз.
-    voice: audio_ogg/d_james_7.ogg
+    voice: voices_assets/d_james_7.wav
     branch: c
   - speaker: Декстер Морган
     text: Так точно, сержант!
-    voice: audio_ogg/m_dexter_7.ogg
+    voice: voices_assets/m_dexter_7.wav
     branch: c
   - speaker: Анхель Батиста
     text: Сержант Доакс, тогда я тоже съезжу с ними, я опрошу того кассира.
-    voice: audio_ogg/b_angel_3.ogg
+    voice: voices_assets/b_angel_3.wav
     branch: c
   - speaker: Фрэнк Ланди
     text: Отлично, а пока мы с сержантом обсудим другие дела.
-    voice: audio_ogg/f_landi_5.ogg
+    voice: voices_assets/f_landi_5.wav
     branch: c
 - id: investigation
   background: bg_assets/2_scene_lab_dexter_masuka_1.jpg
@@ -230,12 +230,12 @@
   - speaker: Винс Масука
     text: 'Декстер, наконец-то ты здесь! Посмотри, что я нашел: наш преступник оставил
       упаковку от пончика на полу.'
-    voice: audio_ogg/v_masuka_4.ogg
+    voice: voices_assets/v_masuka_4.wav
   - speaker: Внутренний Голос
     text: Черт, вот этого мне не хватало...
   - speaker: Декстер Морган
     text: Отлично, Винс!
-    voice: audio_ogg/m_dexter_8.ogg
+    voice: voices_assets/m_dexter_8.wav
   - choices:
     - text: Нужно скорее исследовать отпечатки пальцев.
       branch: a
@@ -245,12 +245,12 @@
       branch: c
   - speaker: Винс Масука
     text: Уже отправил на анализ, а ты пока собирайся. Сейчас поедем на место преступления.
-    voice: audio_ogg/v_masuka_5.ogg
+    voice: voices_assets/v_masuka_5.wav
     branch: a
   - speaker: Винс Масука
     text: А я вот так не думаю, поэтому уже отправил на анализ. Ты пока собирайся,
       нам нужно ехать на место преступления.
-    voice: audio_ogg/v_masuka_6.ogg
+    voice: voices_assets/v_masuka_6.wav
     branch: b
   - speaker: Декстер Морган
     text: '...'
@@ -258,20 +258,20 @@
   - speaker: Винс Масука
     text: Ты не особо разговорчивый сегодня, Декс? Собирайся, нас вызывали на место
       преступления.
-    voice: audio_ogg/v_masuka_7.ogg
+    voice: voices_assets/v_masuka_7.wav
     branch: c
 - id: investigation
   background: bg_assets/2_scene_store_dexter_masuka.jpg
   dialogues:
   - speaker: Винс Масука
     text: Декстер, сфоткай крошки на полу, а я пока проверю подсобку.
-    voice: audio_ogg/v_masuka_8.ogg
+    voice: voices_assets/v_masuka_8.wav
 - id: investigation
   background: bg_assets/2_scene_store_crumbs.jpg
   dialogues:
   - speaker: ???
     text: Забыл вам представиться, я Руди. Руди Купер.
-    voice: audio_ogg/m_brian_13.ogg
+    voice: voices_assets/m_brian_13.wav
 - id: investigation
   background: bg_assets/2_scene_store_dexter_brian.jpg
   dialogues:
@@ -290,11 +290,11 @@
   - speaker: Декстер Морган
     text: Вам следует вернуться к детективу Батисте, наверняка, у него еще есть вопросы
       к вам.
-    voice: audio_ogg/m_dexter_9.ogg
+    voice: voices_assets/m_dexter_9.wav
     branch: b
   - speaker: Декстер Морган
     text: Убирайся отсюда..!
-    voice: audio_ogg/m_dexter_10.ogg
+    voice: voices_assets/m_dexter_10.wav
     branch: c
 - id: investigation
   background: bg_assets/2_scene_store_crumbs_vanish.jpg
@@ -306,7 +306,7 @@
   dialogues:
   - speaker: Сержант Доакс
     text: Декстер, где крошки, про которые говорил Масука?!
-    voice: audio_ogg/d_james_8.ogg
+    voice: voices_assets/d_james_8.wav
   - choices:
     - text: Тот парень.. Он как-то убрал их!
       branch: a
@@ -316,50 +316,50 @@
       branch: c
   - speaker: Декстер Морган
     text: Тот парень.. Он как-то убрал их!
-    voice: audio_ogg/m_dexter_11.ogg
+    voice: voices_assets/m_dexter_11.wav
     branch: a
   - speaker: Сержант Доакс
     text: Какой парень, что ты несешь?!
-    voice: audio_ogg/d_james_9.ogg
+    voice: voices_assets/d_james_9.wav
     branch: a
   - speaker: Декстер Морган
     text: Здесь был какой-то парень, он меня отвлек и уничтожил улики.
-    voice: audio_ogg/m_dexter_12.ogg
+    voice: voices_assets/m_dexter_12.wav
     branch: a
   - speaker: Сержант Доакс
     text: Хватит оправдывать свою безответственность, Декстер! Ты явно что-то недоговариваешь...
       Однажды я узнаю, что именно...
-    voice: audio_ogg/d_james_10.ogg
+    voice: voices_assets/d_james_10.wav
     branch: a
   - speaker: Декстер Морган
     text: Я... Я не знаю... Они были тут...
-    voice: audio_ogg/m_dexter_13.ogg
+    voice: voices_assets/m_dexter_13.wav
     branch: b
   - speaker: Сержант Доакс
     text: В смысле не знаешь?! Декстер, это была важная улика! Ты издеваешься надо
       мной... Живо возвращайся в участок, должны были прийти анализы отпечатков пальцев.
-    voice: audio_ogg/d_james_11.ogg
+    voice: voices_assets/d_james_11.wav
     branch: b
   - speaker: Декстер Морган
     text: Я уже их собрал, сержант.
-    voice: audio_ogg/m_dexter_14.ogg
+    voice: voices_assets/m_dexter_14.wav
     branch: c
   - speaker: Сержант Доакс
     text: Живо возвращайся в участок, должны были прийти анализы отпечатков пальцев.
-    voice: audio_ogg/d_james_12.ogg
+    voice: voices_assets/d_james_12.wav
     branch: c
 - id: investigation
   background: bg_assets/2_scene_outsidestore_dexter_brian.jpg
   dialogues:
   - speaker: Руди Купер
     text: Я спас тебя, теперь ты мой должник.
-    voice: audio_ogg/m_brian_14.ogg
+    voice: voices_assets/m_brian_14.wav
   - speaker: Декстер Морган
     text: Спас?! Ты подставил меня перед сержантом!
-    voice: audio_ogg/m_dexter_15.ogg
+    voice: voices_assets/m_dexter_15.wav
   - speaker: Руди Купер
     text: Ну зачем ты так? Я же пытался тебе помочь. Еще увидимся, Декс...
-    voice: audio_ogg/m_brian_15.ogg
+    voice: voices_assets/m_brian_15.wav
   - speaker: Внутренний Голос
     text: Декс? Почему он так меня назвал? Как будто мы друзья...
 - id: investigation
@@ -367,7 +367,7 @@
   dialogues:
   - speaker: Фрэнк Ланди
     text: Морган, срочно иди сюда! Пришли анализы отпечатков пальцев!
-    voice: audio_ogg/f_landi_6.ogg
+    voice: voices_assets/f_landi_6.wav
 - id: investigation
   background: bg_assets/2_scene_hall_dexter_face.jpg
   dialogues:
@@ -378,37 +378,37 @@
   dialogues:
   - speaker: Фрэнк Ланди
     text: Вот анализы! Посмотри на них, Декстер. Что ты на это скажешь?..
-    voice: audio_ogg/f_landi_7.ogg
+    voice: voices_assets/f_landi_7.wav
 - id: investigation
   background: bg_assets/2_scene_office_dexter_landy_2.jpg
-  sfx: audio_ogg/paper.ogg
+  sfx: sfx_assets/paper.wav
   dialogues:
   - speaker: Внутренний Голос
     text: Неужели это... Неужели это дело рук Руди?
   - speaker: Декстер Морган
     text: Что?.. Но как это возможно, Ланди..?
-    voice: audio_ogg/m_dexter_16.ogg
+    voice: voices_assets/m_dexter_16.wav
 - id: investigation
   background: bg_assets/2_scene_office_dexter_landy_3.jpg
   dialogues:
   - speaker: Фрэнк Ланди
     text: Это ты мне скажи. Сегодня мы получим ордер на обыск и постараемся все узнать...
-    voice: audio_ogg/f_landi_8.ogg
+    voice: voices_assets/f_landi_8.wav
 - id: investigation
   background: bg_assets/2_scene_office_dexter_landy_phone.jpg
-  sfx: audio_ogg/notification.ogg
+  sfx: sfx_assets/notification.wav
   dialogues:
   - speaker: Декстер Морган
     text: '...'
   - speaker: Декстер Морган
     text: Мне... Мне нужно идти, извините.
-    voice: audio_ogg/m_dexter_17.ogg
+    voice: voices_assets/m_dexter_17.wav
 - id: investigation
   background: bg_assets/2_scene_office_dexter_batista.jpg
   dialogues:
   - speaker: Анхель Батиста
     text: Декс, ты слышал про Доакса? Ты думаешь, он способен на такое?
-    voice: audio_ogg/b_angel_4.ogg
+    voice: voices_assets/b_angel_4.wav
   - choices:
     - text: Мне хочется верить, что это не так.
       branch: a
@@ -418,90 +418,90 @@
       branch: c
   - speaker: Анхель Батиста
     text: Мне тоже, приятель. Надеюсь, обыск докажет его невиновность.
-    voice: audio_ogg/b_angel_5.ogg
+    voice: voices_assets/b_angel_5.wav
     branch: a
   - speaker: Анхель Батиста
     text: Декс, я знаю, что у вас с ним напряженные отношения... Но ты же должен понимать,
       что он явно не преступник...
-    voice: audio_ogg/b_angel_6.ogg
+    voice: voices_assets/b_angel_6.wav
     branch: b
   - speaker: Декстер Морган
     text: Надеюсь, ты прав, Анхель.
-    voice: audio_ogg/m_dexter_18.ogg
+    voice: voices_assets/m_dexter_18.wav
     branch: b
   - speaker: Анхель Батиста
     text: Господи, Декстер, да что с тобой?! Твоего коллегу обвиняют в преступлении,
       а тебе все равно?
-    voice: audio_ogg/b_angel_7.ogg
+    voice: voices_assets/b_angel_7.wav
     branch: c
   - speaker: Декстер Морган
     text: Улики указывают на его виновность. Больше ничего не могу сказать...
-    voice: audio_ogg/m_dexter_19.ogg
+    voice: voices_assets/m_dexter_19.wav
     branch: c
 - id: investigation
   background: bg_assets/2_scene_lab_dexter_masuka_2.jpg
   dialogues:
   - speaker: Декстер Морган
     text: Винс, ты уже видел анализ?
-    voice: audio_ogg/m_dexter_20.ogg
+    voice: voices_assets/m_dexter_20.wav
   - speaker: Винс Масука
     text: Ага, я его и принес к Ланди. Все еще не могу поверить... Сержант Доакс?
-    voice: audio_ogg/v_masuka_9.ogg
+    voice: voices_assets/v_masuka_9.wav
   - speaker: Декстер Морган
     text: Согласен с тобой... Как думаешь, сержанта мог кто-нибудь подставить?
-    voice: audio_ogg/m_dexter_21.ogg
+    voice: voices_assets/m_dexter_21.wav
   - speaker: Винс Масука
     text: Ну не знаю... Доакс - тот еще кадр, но я не видел, чтобы он с кем-то враждовал...
-    voice: audio_ogg/v_masuka_10.ogg
+    voice: voices_assets/v_masuka_10.wav
   - speaker: Внутренний Голос
     text: Я знаю только одного человека, который мог бы подставить Доакса... Руди,
       тот кассир.
   - speaker: Винс Масука
     text: Знаешь, мне с первого взгляда не понравился тот кассир! Какой нормальный
       человек будет сидеть ночью в магазине пончиков?
-    voice: audio_ogg/v_masuka_11.ogg
+    voice: voices_assets/v_masuka_11.wav
   - speaker: Внутренний Голос
     text: С меня хватит. Я уже устал играть в его игры, пора заканчивать с Руди.
   - speaker: Винс Масука
     text: Декс? Ты что-то сказал?
-    voice: audio_ogg/v_masuka_12.ogg
+    voice: voices_assets/v_masuka_12.wav
   - speaker: Декстер Морган
     text: Что? Нет, я молчал...
-    voice: audio_ogg/m_dexter_22.ogg
+    voice: voices_assets/m_dexter_22.wav
   - speaker: Декстер Морган
     text: '...'
   - speaker: Декстер Морган
     text: Мне пора.
-    voice: audio_ogg/m_dexter_23.ogg
+    voice: voices_assets/m_dexter_23.wav
 - id: investigation
   background: bg_assets/2_scene_home_dexter_doakes.jpg
   dialogues:
   - speaker: Сержант Доакс
     text: Ах ты подлец! Решил подставить меня, да!?
-    voice: audio_ogg/d_james_13.ogg
+    voice: voices_assets/d_james_13.wav
   - speaker: Декстер Морган
     text: Сержант? Что вы делаете у меня дома?
-    voice: audio_ogg/m_dexter_24.ogg
+    voice: voices_assets/m_dexter_24.wav
   - speaker: Сержант Доакс
     text: Отвечай! Ты в сговоре с этим кассиром?
-    voice: audio_ogg/d_james_14.ogg
+    voice: voices_assets/d_james_14.wav
   - speaker: Декстер Морган
     text: Я не понимаю, о чем вы говорите.
-    voice: audio_ogg/m_dexter_25.ogg
+    voice: voices_assets/m_dexter_25.wav
   - speaker: Сержант Доакс
     text: Не ври мне, Морган!
-    voice: audio_ogg/d_james_15.ogg
+    voice: voices_assets/d_james_15.wav
   - speaker: Внутренний Голос
     text: Он слишком близко. Намного ближе, чем должен быть.
   - speaker: Декстер Морган
     text: Если у вас есть доказательства - покажите их Ланди.
-    voice: audio_ogg/m_dexter_26.ogg
+    voice: voices_assets/m_dexter_26.wav
   - speaker: Сержант Доакс
     text: Я покажу. Но сначала хочу услышать это от тебя.
-    voice: audio_ogg/d_james_16.ogg
+    voice: voices_assets/d_james_16.wav
   - speaker: Сержант Доакс
     text: Этот кассир... Он знает тебя, да?
-    voice: audio_ogg/d_james_17.ogg
+    voice: voices_assets/d_james_17.wav
   - choices:
     - text: Мы с ним не знакомы.
       branch: a
@@ -511,34 +511,34 @@
       branch: c
   - speaker: Декстер Морган
     text: Мы с ним не знакомы.
-    voice: audio_ogg/m_dexter_27.ogg
+    voice: voices_assets/m_dexter_27.wav
     branch: a
   - speaker: Сержант Доакс
     text: Как всегда, из твоего рта выходит только ложь.
-    voice: audio_ogg/d_james_18.ogg
+    voice: voices_assets/d_james_18.wav
     branch: a
   - speaker: Декстер Морган
     text: Я его впервые в жизни увидел.
-    voice: audio_ogg/m_dexter_28.ogg
+    voice: voices_assets/m_dexter_28.wav
     branch: b
   - speaker: Сержант Доакс
     text: Ага, конечно... Знаешь, ты слишком спокоен для человека, которого допрашивают...
-    voice: audio_ogg/d_james_19.ogg
+    voice: voices_assets/d_james_19.wav
     branch: b
   - speaker: Декстер Морган
     text: А вы хотите скинуть вину на меня?
-    voice: audio_ogg/m_dexter_29.ogg
+    voice: voices_assets/m_dexter_29.wav
     branch: c
   - speaker: Сержант Доакс
     text: Не скинуть, а доказать.
-    voice: audio_ogg/d_james_20.ogg
+    voice: voices_assets/d_james_20.wav
     branch: c
   - speaker: Сержант Доакс
     text: Я докопаюсь до правды... И если ты в этом замешан - тебе конец.
-    voice: audio_ogg/d_james_21.ogg
+    voice: voices_assets/d_james_21.wav
 - id: investigation
   background: bg_assets/2_scene_home_dexter_face.jpg
-  sfx: audio_ogg/door_closed.ogg
+  sfx: sfx_assets/door_closed.wav
   dialogues:
   - speaker: Внутренний Голос
     text: Доакс не сдастся, а Ланди уже почти собрал картину. И где-то между ними
@@ -549,48 +549,48 @@
     text: Но сегодня ночью все изменится.
 - id: final
   background: bg_assets/3_scene_parkinglot_dexter_back.jpg
-  sfx: audio_ogg/night.ogg
+  sfx: sfx_assets/night.wav
   dialogues:
   - speaker: Внутренний Голос
     text: Он написал мне без лишних слов. Без объяснений. И все же... я пришел.
   - speaker: Руди Купер
     text: Ты все-таки пришел.
-    voice: audio_ogg/m_brian_16.ogg
+    voice: voices_assets/m_brian_16.wav
   - speaker: Декстер Морган
     text: Давай уже покончим с этим.
-    voice: audio_ogg/m_dexter_30.ogg
+    voice: voices_assets/m_dexter_30.wav
   - speaker: Руди Купер
     text: Ты обронил его в ту ночь.
-    voice: audio_ogg/m_brian_17.ogg
+    voice: voices_assets/m_brian_17.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_dexter_face.jpg
   dialogues:
   - speaker: Декстер Морган
     text: Верни его.
-    voice: audio_ogg/m_dexter_31.ogg
+    voice: voices_assets/m_dexter_31.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_brian_face.jpg
   dialogues:
   - speaker: Руди Купер
     text: А ты уверен, что хочешь этого?
-    voice: audio_ogg/m_brian_18.ogg
+    voice: voices_assets/m_brian_18.wav
   - speaker: Руди Купер
     text: '...'
   - speaker: Руди Купер
     text: Этот пончик решит судьбы трех человек.
-    voice: audio_ogg/m_brian_19.ogg
+    voice: voices_assets/m_brian_19.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_dexter_face.jpg
   dialogues:
   - speaker: Декстер Морган
     text: Зачем ты все это делаешь?
-    voice: audio_ogg/m_dexter_32.ogg
+    voice: voices_assets/m_dexter_32.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_brian_face.jpg
   dialogues:
   - speaker: Руди Купер
     text: Потому что я искал тебя.
-    voice: audio_ogg/m_brian_20.ogg
+    voice: voices_assets/m_brian_20.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_dexter_face.jpg
   dialogues:
@@ -598,18 +598,18 @@
     text: '...'
   - speaker: Декстер Морган
     text: Что?
-    voice: audio_ogg/m_dexter_33.ogg
+    voice: voices_assets/m_dexter_33.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_brian_face.jpg
   dialogues:
   - speaker: Руди Купер
     text: Я видел, как ты работаешь, как выбираешь.
-    voice: audio_ogg/m_brian_21.ogg
+    voice: voices_assets/m_brian_21.wav
   - speaker: Руди Купер
     text: '...'
   - speaker: Руди Купер
     text: Ты не такой, как они.
-    voice: audio_ogg/m_brian_22.ogg
+    voice: voices_assets/m_brian_22.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_dexter_face.jpg
   dialogues:
@@ -617,18 +617,18 @@
     text: Он говорит так, будто знает меня.
   - speaker: Декстер Морган
     text: Хватит игр, скажи, кто ты!
-    voice: audio_ogg/m_dexter_34.ogg
+    voice: voices_assets/m_dexter_34.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_brian_face.jpg
   dialogues:
   - speaker: Руди Купер
     text: Меня зовут Брайан.
-    voice: audio_ogg/m_brian_23.ogg
+    voice: voices_assets/m_brian_23.wav
   - speaker: Брайан
     text: '...'
   - speaker: Брайан Мозер
     text: Брайан Мозер.
-    voice: audio_ogg/m_brian_24.ogg
+    voice: voices_assets/m_brian_24.wav
   - speaker: Брайан Мозер
     text: '...'
 - id: final
@@ -641,24 +641,24 @@
   dialogues:
   - speaker: Брайан Мозер
     text: Мы были еще совсем детьми. Ты... просто не помнишь.
-    voice: audio_ogg/m_brian_25.ogg
+    voice: voices_assets/m_brian_25.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_dexter_face.jpg
   dialogues:
   - speaker: Декстер Морган
     text: Нет, это невозможно..!
-    voice: audio_ogg/m_dexter_35.ogg
+    voice: voices_assets/m_dexter_35.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_brian_face.jpg
   dialogues:
   - speaker: Брайан Мозер
     text: Возможно.
-    voice: audio_ogg/m_brian_26.ogg
+    voice: voices_assets/m_brian_26.wav
   - speaker: Брайан Мозер
     text: '...'
   - speaker: Брайан Мозер
     text: Ты мой брат, Декстер.
-    voice: audio_ogg/m_brian_27.ogg
+    voice: voices_assets/m_brian_27.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_dexter_face.jpg
   dialogues:
@@ -669,31 +669,31 @@
   dialogues:
   - speaker: Брайан Мозер
     text: Ты всегда любил порядок, ритуалы, контроль.
-    voice: audio_ogg/m_brian_28.ogg
+    voice: voices_assets/m_brian_28.wav
   - speaker: Брайан Мозер
     text: '...'
   - speaker: Брайан Мозер
     text: И пончики в том числе.
-    voice: audio_ogg/m_brian_29.ogg
+    voice: voices_assets/m_brian_29.wav
   - speaker: Брайан Мозер
     text: '...'
   - speaker: Брайан Мозер
     text: Я наблюдал за тобой и понял, что ты такой же, как я.
-    voice: audio_ogg/m_brian_30.ogg
+    voice: voices_assets/m_brian_30.wav
 - id: final
   background: bg_assets/3_scene_parkinglot_brian_donut.jpg
   dialogues:
   - speaker: Брайан Мозер
     text: Теперь у тебя есть настоящий выбор.
-    voice: audio_ogg/m_brian_31.ogg
+    voice: voices_assets/m_brian_31.wav
   - speaker: Брайан Мозер
     text: '...'
   - speaker: Брайан Мозер
     text: Этот пончик может посадить тебя, а может посадить сержанта Доакса.
-    voice: audio_ogg/m_brian_32.ogg
+    voice: voices_assets/m_brian_32.wav
   - speaker: Брайан Мозер
     text: Скажи мне, братец, кого ты выберешь?
-    voice: audio_ogg/m_brian_33.ogg
+    voice: voices_assets/m_brian_33.wav
   - choices:
     - text: Воссоединиться с братом
       next_scene: final_brother
@@ -706,13 +706,13 @@
   dialogues:
   - speaker: Декстер Морган
     text: Простите, сержант...
-    voice: audio_ogg/m_dexter_36.ogg
+    voice: voices_assets/m_dexter_36.wav
 - id: final_brother
   background: bg_assets/3_scene_parkinglot_brian_happyface.jpg
   dialogues:
   - speaker: Брайан Мозер
     text: Я знал, что ты поймешь.
-    voice: audio_ogg/m_brian_34.ogg
+    voice: voices_assets/m_brian_34.wav
 - id: final_brother
   background: bg_assets/3_scene_miamimetro_lundy.jpg
   dialogues:
@@ -720,32 +720,32 @@
     text: Коллеги, у сержанта Доакса была найдена самая главная улика - украденный
       пончик. Его отпечатки на месте преступления и найденный у него украденный пончик
       говорят сами за себя.
-    voice: audio_ogg/f_landi_9.ogg
+    voice: voices_assets/f_landi_9.wav
 - id: final_brother
   background: bg_assets/3_scene_miamimetro_no_lundy.jpg
   dialogues:
   - speaker: Анхель Батиста
     text: Я... Я все еще не могу в это поверить...
-    voice: audio_ogg/b_angel_8.ogg
+    voice: voices_assets/b_angel_8.wav
   - speaker: Винс Масука
     text: Знаешь, Батиста, я всегда знал, что с ним что-то не так!
-    voice: audio_ogg/v_masuka_13.ogg
+    voice: voices_assets/v_masuka_13.wav
   - speaker: Винс Масука
     text: Сержант получил по заслугам, не так ли, Декс?
-    voice: audio_ogg/v_masuka_14.ogg
+    voice: voices_assets/v_masuka_14.wav
   - speaker: Декстер Морган
     text: Ты прав, приятель.
-    voice: audio_ogg/m_dexter_37.ogg
+    voice: voices_assets/m_dexter_37.wav
 - id: final_brother
   background: bg_assets/3_scene_parkinglot_dexter_brian.jpg
   end: true
   dialogues:
   - speaker: Брайан Мозер
     text: Ты готов, Декс?
-    voice: audio_ogg/m_brian_35.ogg
+    voice: voices_assets/m_brian_35.wav
   - speaker: Декстер Морган
     text: Да, брат.
-    voice: audio_ogg/m_dexter_38.ogg
+    voice: voices_assets/m_dexter_38.wav
   - speaker: Внутренний Голос
     text: Всю жизнь я притворялся. Но рядом с ним... мне не нужно больше этого делать.
 - id: final_betray_brian
@@ -753,7 +753,7 @@
   dialogues:
   - speaker: Декстер Морган
     text: Оставь его себе.
-    voice: audio_ogg/m_dexter_39.ogg
+    voice: voices_assets/m_dexter_39.wav
 - id: final_betray_brian
   background: bg_assets/3_scene_parkinglot_dexter_brian_sure.jpg
   dialogues:
@@ -761,10 +761,10 @@
     text: '...'
   - speaker: Брайан Мозер
     text: Ты уверен?
-    voice: audio_ogg/m_brian_36.ogg
+    voice: voices_assets/m_brian_36.wav
   - speaker: Декстер Морган
     text: Да.
-    voice: audio_ogg/m_dexter_40.ogg
+    voice: voices_assets/m_dexter_40.wav
   - speaker: Внутренний Голос
     text: Он дал мне выбор, но я уже сделал его раньше.
 - id: final_betray_brian
@@ -772,20 +772,20 @@
   dialogues:
   - speaker: Сержант Доакс
     text: Руди Купер?
-    voice: audio_ogg/d_james_22.ogg
+    voice: voices_assets/d_james_22.wav
   - speaker: Брайан Мозер
     text: Вы поймали меня.
-    voice: audio_ogg/m_brian_37.ogg
+    voice: voices_assets/m_brian_37.wav
 - id: final_betray_brian
   background: bg_assets/3_scene_arrest_brian_doakes.jpg
   end: true
   dialogues:
   - speaker: Сержант Доакс
     text: Хорошая работа, Морган. Теперь мы квиты.
-    voice: audio_ogg/d_james_23.ogg
+    voice: voices_assets/d_james_23.wav
   - speaker: Брайан Мозер
     text: Я знал, что ты выберешь их.
-    voice: audio_ogg/m_brian_38.ogg
+    voice: voices_assets/m_brian_38.wav
   - speaker: Внутренний Голос
     text: Все обошлось, и вроде бы все на своих местах... Но мой выбор терзает меня
       изнутри.
@@ -794,13 +794,13 @@
   dialogues:
   - speaker: Декстер Морган
     text: Дай его.
-    voice: audio_ogg/m_dexter_41.ogg
+    voice: voices_assets/m_dexter_41.wav
 - id: final_eat_donut
   background: bg_assets/3_scene_parkinglot_dexter_donut.jpg
   dialogues:
   - speaker: Брайан Мозер
     text: Хороший выбор.
-    voice: audio_ogg/m_brian_39.ogg
+    voice: voices_assets/m_brian_39.wav
   - speaker: Внутренний Голос
     text: Это не улика. Это ошибка.
   - speaker: Внутренний Голос
@@ -809,14 +809,14 @@
     text: Моя ошибка.
 - id: final_eat_donut
   background: bg_assets/3_scene_parkinglot_dexter_eating.jpg
-  sfx: audio_ogg/biting.ogg
+  sfx: sfx_assets/biting.wav
   dialogues:
   - speaker: Брайан Мозер
     text: Что ты сделал?
-    voice: audio_ogg/m_brian_40.ogg
+    voice: voices_assets/m_brian_40.wav
   - speaker: Декстер Морган
     text: Все исправил.
-    voice: audio_ogg/m_dexter_42.ogg
+    voice: voices_assets/m_dexter_42.wav
 - id: final_eat_donut
   background: bg_assets/3_scene_miamimetro_lundy.jpg
   dialogues:
@@ -824,30 +824,30 @@
     text: Коллеги, наше расследование зашло в тупик. Отпечатки сержанта Доакса являются
       единственной зацепкой и доказательством. Украденный пончик так и не нашли у
       сержанта дома, скорее всего, он уже съел его.
-    voice: audio_ogg/f_landi_10.ogg
+    voice: voices_assets/f_landi_10.wav
 - id: final_eat_donut
   background: bg_assets/3_scene_miamimetro_no_lundy.jpg
   dialogues:
   - speaker: Анхель Батиста
     text: Это какой-то бред... Разве Доакс был способен на такое?
-    voice: audio_ogg/b_angel_9.ogg
+    voice: voices_assets/b_angel_9.wav
   - speaker: Винс Масука
     text: Знаете, я хотя бы надеялся, что он сохранил пончик как трофей... Но он просто
       съел его?
-    voice: audio_ogg/v_masuka_15.ogg
+    voice: voices_assets/v_masuka_15.wav
   - speaker: Винс Масука
     text: Разве этот пончик стоил его карьеры и свободы?
-    voice: audio_ogg/v_masuka_16.ogg
+    voice: voices_assets/v_masuka_16.wav
   - speaker: Винс Масука
     text: А ты как считаешь, Декс?
-    voice: audio_ogg/v_masuka_17.ogg
+    voice: voices_assets/v_masuka_17.wav
   - speaker: Декстер Морган
     text: Сержант не был особо умен, так что я даже не удивлен...
-    voice: audio_ogg/m_dexter_43.ogg
+    voice: voices_assets/m_dexter_43.wav
   - speaker: Анхель Батиста
     text: Масука, я никогда не пойму вас с Декстером... Каким бы Доакс ни был, он
       все равно был хорошим парнем.
-    voice: audio_ogg/b_angel_10.ogg
+    voice: voices_assets/b_angel_10.wav
 - id: final_eat_donut
   background: bg_assets/3_scene_home_dexter.jpg
   end: true

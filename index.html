@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Декстер • Визуальная новелла</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <main>
+    <section id="menu" hidden>
+      <button id="play" aria-label="Играть"><img src="./menu_assets/playbutton.png" alt=""></button>
+      <button id="credits" aria-label="Титры"><img src="./menu_assets/titlebutton.png" alt=""></button>
+    </section>
+    <section id="game" hidden>
+      <button id="settings" aria-label="Настройки"><img src="./hud_assets/settings.png" alt=""></button>
+      <div id="frame">
+        <button id="line"><strong></strong><span></span></button>
+        <div id="choices"></div>
+        <button id="back" aria-label="Назад"><img src="./hud_assets/backbutton.png" alt=""></button>
+        <button id="next" aria-label="Далее"><img src="./hud_assets/forwardbutton.png" alt=""></button>
+      </div>
+    </section>
+    <section id="pause" hidden>
+      <img src="./pause_assets/settingsname.png" alt="Настройки">
+      <label>Громкость <input type="range" min="0" max="100" value="50"></label>
+      <button id="resume" aria-label="Продолжить"><img src="./pause_assets/continuebutton.png" alt=""></button>
+      <button id="home" aria-label="Главное меню"><img src="./pause_assets/exitmenu.png" alt=""></button>
+    </section>
+    <section id="film" hidden><video playsinline></video><button id="skip">Пропустить ›</button></section>
+    <div id="status">Загрузка…</div>
+  </main>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>
